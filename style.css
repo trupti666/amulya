@@ -1,0 +1,21 @@
+.landing{
+    height:auto;
+    width:auto;
+}
+.logo{
+    height: 30px;
+    width:20px;
+}
+.head{
+    display: flex;
+    justify-content: space-evenly;
+}
+.navigate{
+    display: flex;
+    justify-content: space-evenly;
+}
+.button{
+    background-color: aquamarine;
+    height: 60px;
+    width: 70px;
+}
